@@ -1,0 +1,13 @@
+{
+  "source": "macos",
+  "notifications": {
+    "morning": "08:00",
+    "reminders": [
+      "1day",
+      "1hour",
+      "30min"
+    ]
+  },
+  "timezone": "Asia/Seoul",
+  "calendars": []
+}
